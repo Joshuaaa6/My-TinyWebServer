@@ -1,0 +1,26 @@
+# 编译生成的文件
+server
+*.o
+*.a
+*.so
+
+# 日志文件
+*.log
+2025_09_*_ServerLog
+
+# 数据库相关
+*.db
+*.sqlite
+
+# 系统文件
+.DS_Store
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 其他
+build/
+*.exe
